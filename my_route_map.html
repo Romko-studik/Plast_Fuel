@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_3562f37e3ce4f3431e2890d705042df9 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_3562f37e3ce4f3431e2890d705042df9" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_3562f37e3ce4f3431e2890d705042df9 = L.map(
+                "map_3562f37e3ce4f3431e2890d705042df9",
+                {
+                    center: [49.80600892877601, 24.07102318622144],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 7,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_0808926f761a8702ce0d6a3e0bdf2394 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_0808926f761a8702ce0d6a3e0bdf2394.addTo(map_3562f37e3ce4f3431e2890d705042df9);
+        
+    
+            var marker_b62d0d5eadda6cee411b401e8cad510f = L.marker(
+                [49.80600892877601, 24.07102318622144],
+                {
+}
+            ).addTo(map_3562f37e3ce4f3431e2890d705042df9);
+        
+    
+            var icon_3cd023bcfc9573ffb6fa7796d76364fa = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "green",
+  "iconColor": "white",
+  "icon": "play",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8994e5db9b0e2bcc4b02888f79c0b68d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4c37352f1febf06bc69737b19e0f1e37 = $(`<div id="html_4c37352f1febf06bc69737b19e0f1e37" style="width: 100.0%; height: 100.0%;">Start: Пасічна</div>`)[0];
+                popup_8994e5db9b0e2bcc4b02888f79c0b68d.setContent(html_4c37352f1febf06bc69737b19e0f1e37);
+            
+        
+
+        marker_b62d0d5eadda6cee411b401e8cad510f.bindPopup(popup_8994e5db9b0e2bcc4b02888f79c0b68d)
+        ;
+
+        
+    
+    
+                marker_b62d0d5eadda6cee411b401e8cad510f.setIcon(icon_3cd023bcfc9573ffb6fa7796d76364fa);
+            
+    
+            var marker_5eb8c5077f81c1739a4df157dd00ff2c = L.marker(
+                [49.3641837, 26.9874168],
+                {
+}
+            ).addTo(map_3562f37e3ce4f3431e2890d705042df9);
+        
+    
+            var icon_053107eef59253bea86a4a43d38f8da0 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d127003d66de511101049caa3421d327 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a336273053d3fcc6e3d0903c4de9360f = $(`<div id="html_a336273053d3fcc6e3d0903c4de9360f" style="width: 100.0%; height: 100.0%;">FEG: FEG 1273</div>`)[0];
+                popup_d127003d66de511101049caa3421d327.setContent(html_a336273053d3fcc6e3d0903c4de9360f);
+            
+        
+
+        marker_5eb8c5077f81c1739a4df157dd00ff2c.bindPopup(popup_d127003d66de511101049caa3421d327)
+        ;
+
+        
+    
+    
+                marker_5eb8c5077f81c1739a4df157dd00ff2c.setIcon(icon_053107eef59253bea86a4a43d38f8da0);
+            
+    
+            var poly_line_ef29c92cc8b279d9676f816af4199ca6 = L.polyline(
+                [[49.80600892877601, 24.07102318622144], [49.3641837, 26.9874168]],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "blue", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_3562f37e3ce4f3431e2890d705042df9);
+        
+    
+        var popup_088b5d6ecd8ac3aff76a6f1aa7daa1b7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0ac9c5f77369945535b750cf57195dfe = $(`<div id="html_0ac9c5f77369945535b750cf57195dfe" style="width: 100.0%; height: 100.0%;">Distance: 280.7 km, Fuel used: 64.55 L</div>`)[0];
+                popup_088b5d6ecd8ac3aff76a6f1aa7daa1b7.setContent(html_0ac9c5f77369945535b750cf57195dfe);
+            
+        
+
+        poly_line_ef29c92cc8b279d9676f816af4199ca6.bindPopup(popup_088b5d6ecd8ac3aff76a6f1aa7daa1b7)
+        ;
+
+        
+    
+    
+            var marker_10a60ef9e826853784d26e27433275f2 = L.marker(
+                [49.556175, 27.9491205],
+                {
+}
+            ).addTo(map_3562f37e3ce4f3431e2890d705042df9);
+        
+    
+            var icon_78c256116b03cda4d7a21a6e1c56531c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_834b4c19c70c67ed698206139083c3c4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_62fa29a269af05ad9bd2ee1fdc5972dc = $(`<div id="html_62fa29a269af05ad9bd2ee1fdc5972dc" style="width: 100.0%; height: 100.0%;">FEG: FEG 1805</div>`)[0];
+                popup_834b4c19c70c67ed698206139083c3c4.setContent(html_62fa29a269af05ad9bd2ee1fdc5972dc);
+            
+        
+
+        marker_10a60ef9e826853784d26e27433275f2.bindPopup(popup_834b4c19c70c67ed698206139083c3c4)
+        ;
+
+        
+    
+    
+                marker_10a60ef9e826853784d26e27433275f2.setIcon(icon_78c256116b03cda4d7a21a6e1c56531c);
+            
+    
+            var poly_line_e1b86cd4ba823d8608dfd66d10b2e815 = L.polyline(
+                [[49.3641837, 26.9874168], [49.556175, 27.9491205]],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_3562f37e3ce4f3431e2890d705042df9);
+        
+    
+        var popup_9cd195a457a71ae498a2754097ad8971 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1577f8585b54e72bb971fabc7abf80ed = $(`<div id="html_1577f8585b54e72bb971fabc7abf80ed" style="width: 100.0%; height: 100.0%;">Distance: 94.5 km, Fuel used: 21.74 L</div>`)[0];
+                popup_9cd195a457a71ae498a2754097ad8971.setContent(html_1577f8585b54e72bb971fabc7abf80ed);
+            
+        
+
+        poly_line_e1b86cd4ba823d8608dfd66d10b2e815.bindPopup(popup_9cd195a457a71ae498a2754097ad8971)
+        ;
+
+        
+    
+    
+            var marker_c4e62cb5729a97bd07a5ac69c9db743c = L.marker(
+                [49.2336602, 28.475096],
+                {
+}
+            ).addTo(map_3562f37e3ce4f3431e2890d705042df9);
+        
+    
+            var icon_f35dac21d52d8607d4e32d7aff85d19a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "gas-pump",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_a20c1303f200d2cfd7b690a7bb73ba91 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d74bb2e7aaac772ffec834d04d13be9c = $(`<div id="html_d74bb2e7aaac772ffec834d04d13be9c" style="width: 100.0%; height: 100.0%;">FEG: FEG 813</div>`)[0];
+                popup_a20c1303f200d2cfd7b690a7bb73ba91.setContent(html_d74bb2e7aaac772ffec834d04d13be9c);
+            
+        
+
+        marker_c4e62cb5729a97bd07a5ac69c9db743c.bindPopup(popup_a20c1303f200d2cfd7b690a7bb73ba91)
+        ;
+
+        
+    
+    
+                marker_c4e62cb5729a97bd07a5ac69c9db743c.setIcon(icon_f35dac21d52d8607d4e32d7aff85d19a);
+            
+    
+            var poly_line_67391f3984096483cf74a0297b433714 = L.polyline(
+                [[49.556175, 27.9491205], [49.2336602, 28.475096]],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_3562f37e3ce4f3431e2890d705042df9);
+        
+    
+        var popup_e8cc3e2d339f36f5fa0b9af89ba92ab4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f32f3f65b8fda8985071ac253854e4ab = $(`<div id="html_f32f3f65b8fda8985071ac253854e4ab" style="width: 100.0%; height: 100.0%;">Distance: 68.0 km, Fuel used: 15.64 L</div>`)[0];
+                popup_e8cc3e2d339f36f5fa0b9af89ba92ab4.setContent(html_f32f3f65b8fda8985071ac253854e4ab);
+            
+        
+
+        poly_line_67391f3984096483cf74a0297b433714.bindPopup(popup_e8cc3e2d339f36f5fa0b9af89ba92ab4)
+        ;
+
+        
+    
+    
+            var marker_5d5bd294ff1ba778a9db09b3698ea8ec = L.marker(
+                [50.00830321550698, 36.244559471042834],
+                {
+}
+            ).addTo(map_3562f37e3ce4f3431e2890d705042df9);
+        
+    
+            var icon_4ba4ffacfcf6e87f62990489dd62c7b7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "stop",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_e77b7e4f1ced3c6c729a7c50d358c6a3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2f73a7cea5affbc3c855f34a9acd9628 = $(`<div id="html_2f73a7cea5affbc3c855f34a9acd9628" style="width: 100.0%; height: 100.0%;">End: Гаршина</div>`)[0];
+                popup_e77b7e4f1ced3c6c729a7c50d358c6a3.setContent(html_2f73a7cea5affbc3c855f34a9acd9628);
+            
+        
+
+        marker_5d5bd294ff1ba778a9db09b3698ea8ec.bindPopup(popup_e77b7e4f1ced3c6c729a7c50d358c6a3)
+        ;
+
+        
+    
+    
+                marker_5d5bd294ff1ba778a9db09b3698ea8ec.setIcon(icon_4ba4ffacfcf6e87f62990489dd62c7b7);
+            
+    
+            var poly_line_c22a8229d7137be81f51f15ce3fafcff = L.polyline(
+                [[49.2336602, 28.475096], [50.00830321550698, 36.244559471042834]],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": false, "fillColor": "orange", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 0.8, "smoothFactor": 1.0, "stroke": true, "weight": 5}
+            ).addTo(map_3562f37e3ce4f3431e2890d705042df9);
+        
+    
+        var popup_54e84d93925792f8d9270026204aef06 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_78ee1d5757938aa26bd98e6cd94fe47d = $(`<div id="html_78ee1d5757938aa26bd98e6cd94fe47d" style="width: 100.0%; height: 100.0%;">Distance: 735.8 km, Fuel used: 169.24 L</div>`)[0];
+                popup_54e84d93925792f8d9270026204aef06.setContent(html_78ee1d5757938aa26bd98e6cd94fe47d);
+            
+        
+
+        poly_line_c22a8229d7137be81f51f15ce3fafcff.bindPopup(popup_54e84d93925792f8d9270026204aef06)
+        ;
+
+        
+    
+</script>
+</html>
